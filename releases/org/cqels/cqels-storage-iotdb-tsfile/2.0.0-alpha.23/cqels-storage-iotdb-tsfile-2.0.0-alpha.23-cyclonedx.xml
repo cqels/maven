@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom serialNumber="urn:uuid:dadb694a-7988-33c3-8de3-a20ec07692b3" version="1" xmlns="http://cyclonedx.org/schema/bom/1.6">
+  <metadata>
+    <lifecycles>
+      <lifecycle>
+        <phase>build</phase>
+      </lifecycle>
+    </lifecycles>
+    <tools>
+      <components>
+        <component type="library">
+          <author>OWASP Foundation</author>
+          <group>org.cyclonedx</group>
+          <name>cyclonedx-maven-plugin</name>
+          <version>2.9.2</version>
+          <description>CycloneDX Maven plugin</description>
+          <hashes>
+            <hash alg="MD5">843a7130400f75d33f563dc7e9f52dea</hash>
+            <hash alg="SHA-1">2cac5a176b9f48801dfc4910d4f6a34bfbb13445</hash>
+            <hash alg="SHA-256">d9e5a12bac3c1a91d85f3a1ad84307099f457ff24aa65b438ba7de9ca784a54e</hash>
+            <hash alg="SHA-512">636f788518752c5a23d14bad41d68b0d549e4b3a3d720d66f2f6e2b8b956207942ee12abba968a1e9aac6cf1d78d9e738a4a75eeb8bc6fca2377030fbb482407</hash>
+            <hash alg="SHA-384">72aad41633b92fadd4dbd1c6f5c1b956836b22d3b96afbdd7ca8b8eb0456eec00c2ed658e3c2d4e93d95048bcc23dac8</hash>
+            <hash alg="SHA3-384">9837cee0f9b7d575f8d88df3ad6f58a075032ad2635e0987abbc102240327f1cec87dc062b3034009f028ab5baf988f9</hash>
+            <hash alg="SHA3-256">4c654267cde6eb6d295dbc06b33e33528412bee57549dae89c85b8df8202dbcb</hash>
+            <hash alg="SHA3-512">f7da73632ef2fd1c2d85f0cf5eebc2b6a3ff1ae2ed0945442e679da71490562a2ff6b67422dbd5285f4042eda6637e6f3544f62825a625b38efacfdebc8df137</hash>
+          </hashes>
+        </component>
+      </components>
+    </tools>
+    <component type="library" bom-ref="pkg:maven/org.cqels/cqels-storage-iotdb-tsfile@2.0.0-alpha.23?type=jar">
+      <group>org.cqels</group>
+      <name>cqels-storage-iotdb-tsfile</name>
+      <version>2.0.0-alpha.23</version>
+      <description>IoTDB TsFile-style storage backend provider for CQELS persistence SPI</description>
+      <licenses>
+        <license>
+          <id>MIT</id>
+          <url>https://opensource.org/license/mit/</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.cqels/cqels-storage-iotdb-tsfile@2.0.0-alpha.23?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/cqels/CQELS4J/cqels-storage-iotdb-tsfile</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <properties>
+      <property name="maven.goal">makeBom</property>
+      <property name="maven.scopes">compile,provided,runtime,system</property>
+      <property name="cdx:reproducible">enabled</property>
+    </properties>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="pkg:maven/org.cqels/cqels-storage-spi@2.0.0-alpha.23?type=jar">
+      <group>org.cqels</group>
+      <name>cqels-storage-spi</name>
+      <version>2.0.0-alpha.23</version>
+      <description>Pluggable persistence interfaces and shared contracts for CQELS</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">bda220fd1dcecaca9bcd3b8893a49274</hash>
+        <hash alg="SHA-1">587a1504adfd0712222619a42c894a21d35675a8</hash>
+        <hash alg="SHA-256">5efe60b8036f4178aefcbff7409fd82df9b41af587402d7fffd022c9e4cfe6c9</hash>
+        <hash alg="SHA-512">11f95159af75a26a7c0ced4c57d464660ce218ef18d3cd163cd69ad067b92fcafe0dd37077311bd02a92289d3a68d57db60aff46b8d0b85e30bf28860c793644</hash>
+        <hash alg="SHA-384">1dad7772be99353c1677d61e52c9357a8f5a090f48f04f000d9843835d075f4bba6275eddf84a55e3f0a53a01e4afb1d</hash>
+        <hash alg="SHA3-384">04bc0c0de2c8d482f017c0c5fdb73ffd3324c98bec3c51658b3d2f000304394c5a8faee700f63c57a35fbc7e298f8d84</hash>
+        <hash alg="SHA3-256">a03817fc208d797e7f56b720e1bb28fa4ecdad262e6f34f06c115159d0792ce8</hash>
+        <hash alg="SHA3-512">222cde57c867aa9e4fbed4bb47711a89071e90b1e5feb5d9665c38925b1d86303f5638f457050c58b3da75366a9449d63436c23f32cb7fd345e93256983c08a6</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+          <url>https://opensource.org/license/mit/</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.cqels/cqels-storage-spi@2.0.0-alpha.23?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/cqels/CQELS4J/cqels-storage-spi</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/io.projectreactor/reactor-core@3.6.0?type=jar">
+      <publisher>reactor</publisher>
+      <group>io.projectreactor</group>
+      <name>reactor-core</name>
+      <version>3.6.0</version>
+      <description>Non-Blocking Reactive Foundation for the JVM</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">a8abf82c595fa25c746afc8102b6c91e</hash>
+        <hash alg="SHA-1">ac8c6923f46c0dff079133e010f0aa3132ccf1c2</hash>
+        <hash alg="SHA-256">1b37779edf618eb526d27986329740fa5c25c61568ca812812d0cca127ceeac1</hash>
+        <hash alg="SHA-512">176142287d930fd367cc3dcb6562929427a9f39ac2552c28a71ae7daadf3c07cfe260134f8f4d3bdaae7f6abfbd4b45e37f9c630db8421da98d0152994daefa9</hash>
+        <hash alg="SHA-384">45935830255dd4157cb63a27b50d2fb53acfa3c557b036e50efc8fd90f038eb4549e9919350953e398c8989a531883f7</hash>
+        <hash alg="SHA3-384">789a52ebd34189fa3c2abf85b90d470e48e4b1454da251db1a29e325c8843ab6d22d1f780a89c6eaf72363e84104c064</hash>
+        <hash alg="SHA3-256">18d56d72d551b98295d9436694939a3247a6eb2eac86820bf37b8e1453b9563c</hash>
+        <hash alg="SHA3-512">e97951151b4b309dc8fbce272cf4c8ef15318acd14bdbaaddd53081ac9ab3fbe6674199e0b2bef70d53a75bb6304d648b79387180d3c7f084731d5a36bccb2af</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/io.projectreactor/reactor-core@3.6.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/reactor/reactor-core</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/reactor/reactor-core/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/reactor/reactor-core</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.reactivestreams/reactive-streams@1.0.4?type=jar">
+      <group>org.reactivestreams</group>
+      <name>reactive-streams</name>
+      <version>1.0.4</version>
+      <description>A Protocol for Asynchronous Non-Blocking Data Sequence</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">eda7978509c32d99166745cc144c99cd</hash>
+        <hash alg="SHA-1">3864a1320d97d7b045f729a326e1e077661f31b7</hash>
+        <hash alg="SHA-256">f75ca597789b3dac58f61857b9ac2e1034a68fa672db35055a8fb4509e325f28</hash>
+        <hash alg="SHA-512">cdab6bd156f39106cd6bbfd47df1f4b0a89dc4aa28c68c31ef12a463193c688897e415f01b8d7f0d487b0e6b5bd2f19044bf8605704b024f26d6aa1f4f9a2471</hash>
+        <hash alg="SHA-384">ce787a93e3993dca02d7ccb8a65b2922bc94bfaf5a521ffb5567300a9abc3c222ebbfffed28f5219934ceb3da5b3e9c8</hash>
+        <hash alg="SHA3-384">68daf9498232897989ee91c1ad47c28796c028658cfe023c2907152cd64ac303a3bd961e5d33d952be7441bee7ff5f14</hash>
+        <hash alg="SHA3-256">0c2165ea39330d7cccf05aa60067dc8562a15db7f23690c8d4fc71cd3e49fdd8</hash>
+        <hash alg="SHA3-512">19c2d866a6c4d7c61ceb63d3b98324928eac880c8f23d84202c1145b4779438b1b275f1d20c74b06ecb0fbfe83baaecce3b4366ead0f7cc8b7b6916a8910c944</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT-0</id>
+          <url>https://github.com/aws/mit-0</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.reactivestreams/reactive-streams@1.0.4?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>http://www.reactive-streams.org/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.slf4j/slf4j-api@2.0.9?type=jar">
+      <publisher>QOS.ch</publisher>
+      <group>org.slf4j</group>
+      <name>slf4j-api</name>
+      <version>2.0.9</version>
+      <description>The slf4j API</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">45630e54b0f0ac2b3c80462515ad8fda</hash>
+        <hash alg="SHA-1">7cf2726fdcfbc8610f9a71fb3ed639871f315340</hash>
+        <hash alg="SHA-256">0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c</hash>
+        <hash alg="SHA-512">069e6ddce79617e37d61758120c7e68348ee62f255781948937f7bec3058e46244026d7f6a11e90fbc15cd4288c4bb1acee4f242af521c721a9e68a05e64d526</hash>
+        <hash alg="SHA-384">fd6f7ad85d02ac63cd1a586c8bb158c1fc000495f512f097731ea9f749b5da2637615b821294962805ba312c738f40aa</hash>
+        <hash alg="SHA3-384">17cd61f59a162250b52a89c7c56eb60da253b776210500313c7b82744483ff84717946f969251fb4d76f9bb12a2458fe</hash>
+        <hash alg="SHA3-256">9dcb04582c64c79e788f9191195834ec75bb3457133d22a176a0ccb069b97103</hash>
+        <hash alg="SHA3-512">990faffa454598a3fa82affe30f1323db769d2e1fff20d9c7163ef6fd95ac7a0874c06a634207a2eaed9e5afbdee68b225138fc75018717ba97efe3ffe92c88a</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+          <url>https://opensource.org/license/mit/</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.slf4j/slf4j-api@2.0.9?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>http://www.slf4j.org</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/qos-ch/slf4j/slf4j-parent/slf4j-api</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.eclipse.rdf4j/rdf4j-model-api@4.3.8?type=jar">
+      <publisher>Eclipse Foundation</publisher>
+      <group>org.eclipse.rdf4j</group>
+      <name>rdf4j-model-api</name>
+      <version>4.3.8</version>
+      <description>RDF model interfaces.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">c04c4028c09d0faec472990c320fac93</hash>
+        <hash alg="SHA-1">6a8f68f344d2add5fd5291465b33268ef53f99a7</hash>
+        <hash alg="SHA-256">32243eb195ec47d544b74e5c8f8e06d8f61865cbbfdc3f48d19f9b4b3f257f91</hash>
+        <hash alg="SHA-512">18242038b563981a48e94d7f2404c8468aa3b2b1cbe125920ab4fee9dfadeebec7d2ebb5fa06d18e6d94f00b1ecc07edf40a2ae52782651ee91255618bd18735</hash>
+        <hash alg="SHA-384">164574ff30938f94ac4d3c2310d1c934839d07c636d547ee7695972989443fc7af4564ac59e5944b55b18a790b8144e3</hash>
+        <hash alg="SHA3-384">5a8d053393ee1878abdc68552cda28f622b216149e5dc534e4059a804dc99e40af3ba93bb751c9e48215dafcf9029d7d</hash>
+        <hash alg="SHA3-256">cd7a195dca48686bcee49ab678cad4ce366ab78b17de7599314e19e24027ebf6</hash>
+        <hash alg="SHA3-512">56356c58bb224f4141807d3e5414fbf0180598d26a9fcb39716cc251807840a3c1ed2d96e426fc7e93757efab6427475f7d4dc42907666b96392310687ec5d05</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.eclipse.rdf4j/rdf4j-model-api@4.3.8?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://rdf4j.org/rdf4j-core/rdf4j-model-api/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/eclipse/rdf4j/rdf4j-core/rdf4j-model-api</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.eclipse.rdf4j/rdf4j-common-annotation@4.3.8?type=jar">
+      <publisher>Eclipse Foundation</publisher>
+      <group>org.eclipse.rdf4j</group>
+      <name>rdf4j-common-annotation</name>
+      <version>4.3.8</version>
+      <description>RDF4J common annotation classes</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">dc3209fd68cb8c768220a93e1121ed16</hash>
+        <hash alg="SHA-1">9ef58bb110b7191ab10026f792e2da35652c545b</hash>
+        <hash alg="SHA-256">ed98ecc554c644138fdb19c9b2a346d9360a58854f25838d119ba74c139b5b63</hash>
+        <hash alg="SHA-512">b91b1c55ea926fc39f2b1892851759642d315a34714f9aff2dc1ee0c05aaa0f1e0a0f098aa5f08d5316c6098a1ceac1df3dbd022e107421079cf9a553c73bf54</hash>
+        <hash alg="SHA-384">bade30ee6463adbe4f8bf09113ed9e2c2a3b45a946af55c6eaf4fdf3d9815a86c74ee9c2a5600c548323ea685c26f17a</hash>
+        <hash alg="SHA3-384">5e4576d242ecbf1fcd120b00bb12361bdb78236ea1719b349c2e8caf74e703b32bbfd0d9dedd80c2817aa63f1f854fff</hash>
+        <hash alg="SHA3-256">15eacc96d8bee6a057f9487a18d7a24c6366d7d56535087015f3cfc844b968a7</hash>
+        <hash alg="SHA3-512">0b4fc4dca5662bfe8e106efa8b2e2a41df7f97932c2d5fcafe2c71b367a162f81b1dde8b5a062478f17e5cd6210406399f374ae508acc0c87f25e9aeb2a30dc9</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.eclipse.rdf4j/rdf4j-common-annotation@4.3.8?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://rdf4j.org/rdf4j-core/rdf4j-common/rdf4j-common-annotation/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/eclipse/rdf4j/rdf4j-core/rdf4j-common/rdf4j-common-annotation</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.apache.tsfile/tsfile@2.3.0?type=jar">
+      <publisher>The Apache Software Foundation</publisher>
+      <group>org.apache.tsfile</group>
+      <name>tsfile</name>
+      <version>2.3.0</version>
+      <description>A columnar file format designed for time-series data</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">7678db744d0e23bf30ebe543a937419e</hash>
+        <hash alg="SHA-1">195584b214b3fbde15bf2be89ffa51a2012a36fc</hash>
+        <hash alg="SHA-256">3e69b3e4bce60c959fb403e24ba9970e75e1c5f84c8863346f5b80d71ff58b11</hash>
+        <hash alg="SHA-512">1a51a8b8bdfba5e53ce5e61d743733feb2ae7b0e5db52ce4ab7dcd25dfba239691401642fbc40dd8881e2e4d12bce870b5f00f2ddcf417bc0cc1fd42f922c076</hash>
+        <hash alg="SHA-384">70924b77df9fe440573f57c00e9ea81018292289eb71877372a0658b7d9e06a1b6eff1fdf277b9612c5bad8f6bd976fe</hash>
+        <hash alg="SHA3-384">ffb69c4d7556210e6a32bfe5ff1af9c6633dfc237d4a764893bd7d266b91265844cb45ab9a3d1b6852f8d3039dc05645</hash>
+        <hash alg="SHA3-256">f9a4e9f3b831d4f21cd154116b4349a1d34500fb0964288a3fd9d8114de8a34f</hash>
+        <hash alg="SHA3-512">47d0271b857dc8a212a4095a94af97613652a3d132d2677344e56ba23a28218ec24ee210fb94aa81b761e19eb624f0a9ef2932477087ef009f488301fbaa4fdb</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.apache.tsfile/tsfile@2.3.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://www.apache.org/tsfile-parent/tsfile-java/tsfile/</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://repository.apache.org/service/local/staging/deploy/maven2</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/apache/tsfile/issues</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://mail-archives.apache.org/mod_mbox/tsfile-dev/</url>
+        </reference>
+        <reference type="vcs">
+          <url>ssh://git@github.com:apache/tsfile.git/tsfile-java/tsfile</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.apache.tsfile/common@2.3.0?type=jar">
+      <publisher>The Apache Software Foundation</publisher>
+      <group>org.apache.tsfile</group>
+      <name>common</name>
+      <version>2.3.0</version>
+      <description>The Apache Software Foundation provides support for the Apache community of open-source software projects.
+    The Apache projects are characterized by a collaborative, consensus based development process, an open and
+    pragmatic software license, and a desire to create high quality software that leads the way in its field.
+    We consider ourselves not simply a group of projects sharing a server, but rather a community of developers
+    and users.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">224b5754bdf639c14631cfed577e4b9c</hash>
+        <hash alg="SHA-1">e2bb3382860d7e88578b867788daee8e5ffce2ac</hash>
+        <hash alg="SHA-256">c5c9cefed054c90801008761ff54f85003ae72398706e6fd82e67c16a16ba78c</hash>
+        <hash alg="SHA-512">ed73f52eaaa90c7a8a7cc5176d3df0be74e55d7f2af875a386bb2ddbaabc4c329da6b8e5872d1c8c9a5126d1d465baf2eac47cfe6828cbdac58a03443bc59885</hash>
+        <hash alg="SHA-384">2f7f4cf3ee3ec859dc8ae744dfc8582619efff8b6dd0ff15266ca3fbf5bfea9c9b7560168a03f8a210762b3010e80eba</hash>
+        <hash alg="SHA3-384">3ee22e3f6c78fbffd54bd11964cb45141a9eb72a7e4e88e7cec8689960e37422efda752236a0a650e420473215f605b4</hash>
+        <hash alg="SHA3-256">d28f5ebd6000f778f4253b93cf662a8ee3a7c0a71b71ac9bea7e1cf238691f11</hash>
+        <hash alg="SHA3-512">7702a4b8acd31c541e85ff198c220fc7a4f695d3f16e66df9945d3f7b514c814f8573efb0422582bde027b262439520eacefa7dce8a293085ef8969b41c5ba06</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.apache.tsfile/common@2.3.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://www.apache.org/tsfile-parent/tsfile-java/common/</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://repository.apache.org/service/local/staging/deploy/maven2</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/apache/tsfile/issues</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://mail-archives.apache.org/mod_mbox/tsfile-dev/</url>
+        </reference>
+        <reference type="vcs">
+          <url>ssh://git@github.com:apache/tsfile.git/tsfile-java/common</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.antlr/antlr4-runtime@4.9.3?type=jar">
+      <publisher>ANTLR</publisher>
+      <group>org.antlr</group>
+      <name>antlr4-runtime</name>
+      <version>4.9.3</version>
+      <description>The ANTLR 4 Runtime</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">718f199bafa6574ffa1111fa3e10276a</hash>
+        <hash alg="SHA-1">81befc16ebedb8b8aea3e4c0835dd5ca7e8523a8</hash>
+        <hash alg="SHA-256">131a6594969bc4f321d652ea2a33bc0e378ca312685ef87791b2c60b29d01ea5</hash>
+        <hash alg="SHA-512">2c3763a8fbc7af110df5d6bb57692759b23e8bf961a53694c69bde4cd9d8c3a8eaa55cf376ce34c6c4e2035a99d7abf08c6ffa3b75d18a6d93a9c1ca95927ea8</hash>
+        <hash alg="SHA-384">62a62dab4a27733a810b97fe5544eb1b5b25d2df83ea8d93802cb0e6fd1b4b3ca5a130c51aa9198deefc30cd0f062841</hash>
+        <hash alg="SHA3-384">e2919d471a5b4fa318cd34d4a9fa5a9e1fa4ed37e0ee34c72031f950c447c16df828cbe96635e525859153080b97510b</hash>
+        <hash alg="SHA3-256">70c29f56fa10bfccfd47623ca6e9d3625e1b81da7b0e57269def1d6f84c5cd6e</hash>
+        <hash alg="SHA3-512">1a80c6cc4e5cd8e1455717e6d9fc3ab7937eb23f907e4189358f4b2f3eb14475689c02a8258419f6956feaf6da0c0c5cdcfb9300f91efef2f5bfbabac092386c</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-4-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.antlr/antlr4-runtime@4.9.3?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>http://www.antlr.org/antlr4-runtime</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/antlr/antlr4/issues</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://groups.google.com/forum/?fromgroups#!forum/antlr-discussion</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/antlr/antlr4/tree/master/antlr4-runtime</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.github.luben/zstd-jni@1.5.6-3?type=jar">
+      <publisher>com.github.luben</publisher>
+      <group>com.github.luben</group>
+      <name>zstd-jni</name>
+      <version>1.5.6-3</version>
+      <description>JNI bindings for Zstd native library that provides fast and high compression lossless algorithm for Java and all JVM languages.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">67b722d1bc7f256235ddf32a320c1d0c</hash>
+        <hash alg="SHA-1">823b794106e4bcb80110f49408d1641231f25927</hash>
+        <hash alg="SHA-256">f72ede1b39258faf81277dc58de30c71cbae4253732558d2ce10b53d8b5763d5</hash>
+        <hash alg="SHA-512">bf237e2eb5bf0318a082e8dd480d89887a7c3fa068264b99313f84460a30203649505a293500949f588148a9074a54a4a4a324e9d8aa80475536c4260091ce61</hash>
+        <hash alg="SHA-384">3885377295270021f4a46667ec6a3c36bfac2290caac17e42a9e557a3f9675357abc78576e61b721e1a91cec765322e4</hash>
+        <hash alg="SHA3-384">50a38ba8067882eeb564ef85f9b8bf23e51951886ed99085fc2e422027dccd293cde20a02594a1670ca7e37ad67effdf</hash>
+        <hash alg="SHA3-256">4cc4540bd0916125870a9fb810eb9fb16c061fac6b8becc2abc9c69a83e130bd</hash>
+        <hash alg="SHA3-512">5404f0198118ebd9f7b05acce4f02051eaa8e0a04fdfee75b0581e61ab688a91761038471d1d364306ceb8ac5ec545dad60a4d09fc0c5fdbcd4fa7c8e50f7f94</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-2-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.github.luben/zstd-jni@1.5.6-3?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/luben/zstd-jni</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.xerial.snappy/snappy-java@1.1.10.9?type=jar">
+      <publisher>xerial.org</publisher>
+      <group>org.xerial.snappy</group>
+      <name>snappy-java</name>
+      <version>1.1.10.9</version>
+      <description>snappy-java: A fast compression/decompression library</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">645284c1b4a115f7500a54ad8367d2d1</hash>
+        <hash alg="SHA-1">f6afcbfe4017d6076a6d40d644c0c0ace886483d</hash>
+        <hash alg="SHA-256">35228628442e4b9797681c7cbd3b26594f6da3379159dbd0cb07094ed3aece0d</hash>
+        <hash alg="SHA-512">f987b2ba02f8fd6d3fb8f7d550148fd1818ce930deaccd32b5f187449fbb7a5cba7eae6d37c7709b0b8d593d2182982fa4d4a06a3e76ff2dd0115d1558286aac</hash>
+        <hash alg="SHA-384">df0a17a271de81fa30c196403593dadbf6e12d005570152ecdf85b921850bf62c99a0e67682e90f77f07e1b124de9737</hash>
+        <hash alg="SHA3-384">80834166f26c7929d1ce3ba1a0b37bedd621577fa47dd07aa74605ea61c563b0cd887e2e997122980ab9a561d4bff017</hash>
+        <hash alg="SHA3-256">392f2d13e850ecf3d0929d605928e3f2ff1293f039e58e9a5f012a38ed53edfe</hash>
+        <hash alg="SHA3-512">fe29042397974c7746638702721eb157ef9579cb0c95fc0b7c39312ba00c06c49beb6fad808e860ed2b21864cf5384a49c8944babe5f33566c38dc00c5392239</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.xerial.snappy/snappy-java@1.1.10.9?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/xerial/snappy-java</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/xerial/snappy-java</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/at.yawk.lz4/lz4-java@1.11.4?type=jar">
+      <group>at.yawk.lz4</group>
+      <name>lz4-java</name>
+      <version>1.11.4</version>
+      <description>Java bindings and pure Java implementations of LZ4 and XXHash</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">bf4431da97b91459fba1ad55e42bcd78</hash>
+        <hash alg="SHA-1">a27ccbac6c886771d3db36f91b144950bdb5082a</hash>
+        <hash alg="SHA-256">58c8e0b813960d2a248e050c353baea73139b48a2ffc55382d42c69707e17325</hash>
+        <hash alg="SHA-512">0db8664f43cc4e0f5af07d7adbac7ba5a1137e8cf15379fa749c3b5a483b2f639d609b6e4acecfb6caeac5a5e11bc4a909ef4dae54e82915f3954e74d6d0b62e</hash>
+        <hash alg="SHA-384">2ea8b956ee33b0753e644e64f6eb19060ec2e969152e0bff0351b520a9e7d7865109d5ac49077c63f5be200cc1046e93</hash>
+        <hash alg="SHA3-384">895c23271ae2740a26593008a736cab33546895b3ade1d26bddd70961fd8ca1beeac8319e3fd5e1418d81fc0a377e048</hash>
+        <hash alg="SHA3-256">3e62e56ac56625e89aa7cc69dce9e1a25a8b01da09ddd2de8d9c7e9022b9bcdc</hash>
+        <hash alg="SHA3-512">dac9c7ccd77a70586608db9e4bc09624ee08ab6aa86bb7d11d482b02b8a56f39d2159ad6230a9e7ac292828a50fae4afedbebd6f41b63aaddb7a98d8f309b601</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/at.yawk.lz4/lz4-java@1.11.4?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/yawkat/lz4-java</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/yawkat/lz4-java</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.tukaani/xz@1.10?type=jar">
+      <group>org.tukaani</group>
+      <name>xz</name>
+      <version>1.10</version>
+      <description>XZ data compression</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">56e3fd256e5423a74393bd5eaa5302bb</hash>
+        <hash alg="SHA-1">1be8166f89e035a56c6bfc67dbc423996fe577e2</hash>
+        <hash alg="SHA-256">95c63c1a55b22dd6453890a419cc1a640f790bbf7d8ae82db1e30aefefb08888</hash>
+        <hash alg="SHA-512">af234bb2a5d42b355ea020c5b687268f0336e393eae69a05251677151d1e85b1e34999d5a6be6451e0b047e3cf13341dc227a5483553766252b0ea66025a44f9</hash>
+        <hash alg="SHA-384">b078b623faac3600d11bf905fd3e800439b101bf11096834305c04e015aae0096765bbd20e61bacae83eadd7e3a9e2af</hash>
+        <hash alg="SHA3-384">c51f9a76a9d9972526c8acf1d0e3eebe77557ea00aba2296bf4eee2cd47e11c98fcec5343c2507c83dc2e2ff6c73a40f</hash>
+        <hash alg="SHA3-256">e211a91b89c5198152dd602caf00f3433462004859e885d5dfb4f00ca6b2633e</hash>
+        <hash alg="SHA3-512">baa9fff0a0c0e1409bc2b5cf1b024397aef8a189a11b648bc0d4eea0b4827a30a78865b2db7ad99b0143e370de2a854efc3b95ca61fa770ab46c12e68aff2754</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>0BSD</id>
+          <url>http://landley.net/toybox/license.html</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.tukaani/xz@1.10?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://tukaani.org/xz/java.html</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/tukaani-project/xz-java</url>
+        </reference>
+      </externalReferences>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="pkg:maven/org.cqels/cqels-storage-iotdb-tsfile@2.0.0-alpha.23?type=jar">
+      <dependency ref="pkg:maven/org.cqels/cqels-storage-spi@2.0.0-alpha.23?type=jar"/>
+      <dependency ref="pkg:maven/org.apache.tsfile/tsfile@2.3.0?type=jar"/>
+      <dependency ref="pkg:maven/org.antlr/antlr4-runtime@4.9.3?type=jar"/>
+      <dependency ref="pkg:maven/com.github.luben/zstd-jni@1.5.6-3?type=jar"/>
+      <dependency ref="pkg:maven/org.xerial.snappy/snappy-java@1.1.10.9?type=jar"/>
+      <dependency ref="pkg:maven/at.yawk.lz4/lz4-java@1.11.4?type=jar"/>
+      <dependency ref="pkg:maven/org.tukaani/xz@1.10?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.cqels/cqels-storage-spi@2.0.0-alpha.23?type=jar">
+      <dependency ref="pkg:maven/io.projectreactor/reactor-core@3.6.0?type=jar"/>
+      <dependency ref="pkg:maven/org.slf4j/slf4j-api@2.0.9?type=jar"/>
+      <dependency ref="pkg:maven/org.eclipse.rdf4j/rdf4j-model-api@4.3.8?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/io.projectreactor/reactor-core@3.6.0?type=jar">
+      <dependency ref="pkg:maven/org.reactivestreams/reactive-streams@1.0.4?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.reactivestreams/reactive-streams@1.0.4?type=jar"/>
+    <dependency ref="pkg:maven/org.slf4j/slf4j-api@2.0.9?type=jar"/>
+    <dependency ref="pkg:maven/org.eclipse.rdf4j/rdf4j-model-api@4.3.8?type=jar">
+      <dependency ref="pkg:maven/org.eclipse.rdf4j/rdf4j-common-annotation@4.3.8?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.eclipse.rdf4j/rdf4j-common-annotation@4.3.8?type=jar"/>
+    <dependency ref="pkg:maven/org.apache.tsfile/tsfile@2.3.0?type=jar">
+      <dependency ref="pkg:maven/org.apache.tsfile/common@2.3.0?type=jar"/>
+      <dependency ref="pkg:maven/com.github.luben/zstd-jni@1.5.6-3?type=jar"/>
+      <dependency ref="pkg:maven/org.xerial.snappy/snappy-java@1.1.10.9?type=jar"/>
+      <dependency ref="pkg:maven/at.yawk.lz4/lz4-java@1.11.4?type=jar"/>
+      <dependency ref="pkg:maven/org.tukaani/xz@1.10?type=jar"/>
+      <dependency ref="pkg:maven/org.slf4j/slf4j-api@2.0.9?type=jar"/>
+      <dependency ref="pkg:maven/org.antlr/antlr4-runtime@4.9.3?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.apache.tsfile/common@2.3.0?type=jar"/>
+    <dependency ref="pkg:maven/com.github.luben/zstd-jni@1.5.6-3?type=jar"/>
+    <dependency ref="pkg:maven/org.xerial.snappy/snappy-java@1.1.10.9?type=jar"/>
+    <dependency ref="pkg:maven/at.yawk.lz4/lz4-java@1.11.4?type=jar"/>
+    <dependency ref="pkg:maven/org.tukaani/xz@1.10?type=jar"/>
+    <dependency ref="pkg:maven/org.antlr/antlr4-runtime@4.9.3?type=jar"/>
+  </dependencies>
+</bom>
